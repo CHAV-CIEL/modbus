@@ -87,6 +87,7 @@
             this.textBoxAdresseIP.Name = "textBoxAdresseIP";
             this.textBoxAdresseIP.Size = new System.Drawing.Size(100, 20);
             this.textBoxAdresseIP.TabIndex = 5;
+            this.textBoxAdresseIP.Text = "172.17.50.180";
             this.textBoxAdresseIP.TextChanged += new System.EventHandler(this.textBoxAdresseIP_TextChanged);
             // 
             // textBoxStatut
